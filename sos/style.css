@@ -1,0 +1,469 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;    
+}
+body{
+    background-color: var(--verde_claro);
+    min-width: 320px;
+}
+img {
+    max-width: 100%;
+}
+:root{
+    --verde_floresta:#164B2D;
+    --verde_escuro:#2F6B45;
+    --verde_claro:#DCEFE3;
+    --creme:#F4F1E8;
+    --caramelo:#DDAA72;
+    --rosa:#E9A7A0;
+    --grafite:#292B29;
+}
+.topo_da_pagina {
+    display: flex;
+    align-items: center;
+    justify-content:center;
+    background-color: var(--caramelo);
+    
+}
+.topo_da_pagina img{
+    height: auto;  
+    width: 250px; 
+}
+.informacoes{
+    display: grid;
+    grid-template-columns: auto repeat(5, minmax(0, 1fr));
+    align-items: center;
+    gap: 12px;
+    padding: 8px 16px;
+    background-color: var(--verde_escuro);
+    
+}
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.informacoes img{
+    display: block;
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+.informacoes a{
+    display: block;
+    min-width: 0;
+    padding: 10px 6px;
+    border-radius: 6px;
+    background-color: var(--verde_claro);
+    color: var(--grafite);
+    text-decoration: none;
+    text-align: center;
+    font-size: clamp(12px, 1.1vw, 17px);
+    overflow-wrap: anywhere;
+}
+.sobre_nos{
+    font-size: xx-large;
+    background-color: var(--verde_claro);
+}
+.galeria_1,.galeria_2{
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: start;
+    justify-items: center;
+    gap: 16px;
+    padding: 16px 12px 24px;
+    background-color: var(--verde_claro);
+    max-width: 1200px; 
+    margin: 0 auto;
+}
+.nossos_projetos h1{
+    background-color: var(--verde_escuro);
+    color: var(--creme);
+    padding: 1%;
+    text-align: center;
+    border: 5px solid var(--verde_floresta) ;
+    margin: 0 auto;
+
+}
+.galeria_1 img, .galeria_2 img{
+    display: block;
+    box-sizing: border-box;
+    width: min(85%, 260px);
+    aspect-ratio: 3 / 4;
+    height: auto;
+    object-fit: cover;
+    border: 5px solid var(--grafite);
+    border-radius: 50%;
+    margin: 0;
+}
+.como_doar h1{
+    background-color: var(--verde_escuro);
+    color: var(--creme);
+    padding: 1%;
+    text-align: center;
+    border: 5px solid var(--verde_floresta) ;
+}
+.card_doacao{
+    background-color: #292B29;
+    display: flex;
+    justify-content: center;
+}
+.cards{
+    display: grid;
+    grid-template-columns: 2fr 2fr;
+    justify-content: center;
+}
+
+.cards label{
+    cursor: pointer;
+    background-color: var(--creme);
+    width: 350px;
+    margin: 10px;
+    padding: 3px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--grafite);
+}
+.cards input:checked + div{
+    border: 5px solid var(--grafite);
+    color: var(--creme);
+    background-color: var(--verde_floresta);
+}
+.cards input{
+    display: none;
+}
+.button{
+    background-color: var(--grafite);
+    display: flex;
+    justify-content: center;
+    padding: 2%;
+}
+.button button{
+    width: 732px;    
+    padding: 10px;
+    font-size: x-large;
+    background-color: var(--verde_floresta);
+    color: var(--creme);
+}
+.button button:hover{
+    background-color: var(--verde_escuro);
+}
+
+.contatos{
+    background-color: var(--verde_escuro);
+    display: block;
+}
+.adocao h1{
+    background-color: var(--verde_escuro);
+    color: var(--creme);
+    padding: 1%;
+    text-align: center;}
+.contatos{
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    background-color: var(--verde_claro);
+    font-size: x-large;
+    }
+
+footer{
+    background-color: var(--grafite);
+    color: var(--creme);
+}
+@media (min-width: 481px) and (max-width: 1024px) {
+    .informacoes {
+        gap: 8px;
+        padding: 8px;
+    }
+
+    .informacoes img {
+        width: 42px;
+        height: 42px;
+    }
+
+    .informacoes a {
+        font-size: 14px;
+        padding: 8px 4px;
+    }
+
+    .galeria_1,
+    .galeria_2 {
+        gap: 10px;
+        padding: 12px 6px 20px;
+    }
+
+    .galeria_1 img,
+    .galeria_2 img {
+        width: 90%;
+        border-width: 4px;
+    }
+
+    .cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: 100%;
+    max-width: 440px;
+    gap: 12px;
+    margin: 0 auto 16px;
+}
+
+.cards label {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+    padding: 8px 4px;
+}
+
+.button {
+    width: 100%;
+    padding: 0;
+}
+
+.button button {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 440px;
+    min-height: 52px;
+    padding: 10px;
+    font-size: 18px;
+}
+
+    .contatos {
+        flex-wrap: wrap;
+        gap: 24px;
+        padding: 16px;
+    }
+}
+@media (max-width: 480px) {
+    .informacoes {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        gap: 5px;
+        padding: 8px 5px;
+    }
+
+    .informacoes img {
+        display: none;
+    }
+
+    .informacoes a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 42px;
+        padding: 5px 2px;
+        font-size: 11px;
+        overflow-wrap: normal;
+    }
+
+    .galeria_1,
+    .galeria_2 {
+    display: grid;
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: 16px;
+    padding: 16px 8px 24px;
+    }
+
+    .galeria_1 img,
+    .galeria_2 img {
+    display: block;
+    width: min(75%, 240px);
+    margin-left: auto;
+    margin-right: auto;
+    border-width: 4px;
+    }
+
+    .nossos_projetos h1,
+    .como_doar h1,
+    .adocao h1 {
+        font-size: 1.4rem;
+        padding: 10px 4px;
+    }
+
+    .sobre_nos {
+        font-size: 1.2rem;
+    }
+
+    .cards {
+        grid-template-columns: minmax(0, 1fr);
+        width: 100%;
+    }
+
+    .cards label {
+        box-sizing: border-box;
+        width: 100%;
+        margin: 8px 0;
+    }
+
+    .button {
+        padding: 12px;
+    }
+
+    .button button {
+        box-sizing: border-box;
+        width: 100%;
+        font-size: 1rem;
+    }
+
+    .contatos {
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+        padding: 16px;
+        font-size: 1rem;
+    }
+
+    .topo_da_pagina img {
+        max-width: 90%;
+    }
+}
+
+html { scroll-behavior: smooth; }
+section[id], header[id] { scroll-margin-top: 80px; }
+
+
+.msg {
+    display: none;
+    margin-top: 12px;
+    padding: 10px;
+    font-weight: bold;
+    text-align: center;
+    width: min(100%, 732px);
+}
+.msg.sucesso { display: block; background-color: var(--verde_claro); color: var(--verde_floresta); }
+.msg.erro { display: block; background-color: var(--rosa); color: var(--grafite); }
+.button { flex-direction: column; align-items: center; }
+
+
+.outro_valor {
+    background-color: var(--grafite);
+    color: var(--creme);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    padding: 0 2% 12px;
+}
+.outro_valor input {
+    width: min(100%, 732px);
+    padding: 10px;
+    font-size: large;
+}
+
+
+.conversor_sec h1, .voluntario h1, .localizacao h1 {
+    background-color: var(--verde_escuro);
+    color: var(--creme);
+    padding: 1%;
+    text-align: center;
+    border: 5px solid var(--verde_floresta);
+}
+.conversor_sec, .voluntario, .localizacao {
+    background-color: var(--verde_claro);
+    padding-bottom: 24px;
+}
+.conversor_sec p.sub, .voluntario p.sub {
+    text-align: center;
+    font-size: large;
+    padding: 12px;
+}
+
+
+.caixa {
+    background-color: var(--creme);
+    color: var(--grafite);
+    max-width: 700px;
+    margin: 16px auto;
+    padding: 20px;
+    border: 5px solid var(--grafite);
+}
+.campo { margin-bottom: 12px; }
+.campo label { display: block; font-weight: bold; margin-bottom: 4px; }
+.campo input, .campo select {
+    width: 100%;
+    padding: 10px;
+    font-size: 1em;
+    border: 2px solid var(--grafite);
+    background-color: white;
+}
+.campo input:focus, .campo select:focus { outline: 3px solid var(--verde_escuro); }
+.campo input.valido, .campo select.valido { border-color: var(--verde_escuro); }
+.campo input.invalido, .campo select.invalido { border-color: #b3261e; background-color: #fff3f2; }
+.erro-campo { display: block; min-height: 1.2em; font-size: 0.85em; color: #b3261e; }
+.dica { font-size: 0.85em; }
+
+.linha-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.linha-endereco { display: grid; grid-template-columns: 3fr 1fr; gap: 12px; }
+.conversor-linha { display: grid; grid-template-columns: 2fr 1fr; gap: 12px; }
+
+.caixa fieldset { border: 3px solid var(--verde_escuro); padding: 14px; margin-bottom: 16px; }
+.caixa legend { font-weight: bold; padding: 0 8px; color: var(--verde_floresta); }
+.checkbox-termos label { display: flex; gap: 8px; align-items: flex-start; font-weight: normal; }
+.checkbox-termos input { width: auto; margin-top: 5px; }
+
+.btn_form {
+    width: 100%;
+    padding: 12px;
+    font-size: x-large;
+    background-color: var(--verde_floresta);
+    color: var(--creme);
+    border: none;
+    cursor: pointer;
+}
+.btn_form:hover { background-color: var(--verde_escuro); }
+.caixa .msg { width: 100%; }
+
+.resultado {
+    background-color: var(--verde_claro);
+    padding: 16px;
+    text-align: center;
+}
+.valor-convertido { display: block; font-size: 2em; font-weight: bold; color: var(--verde_floresta); }
+.impacto { display: block; margin-top: 8px; }
+.cotacao-info { margin-top: 12px; font-size: 0.85em; text-align: center; }
+.cotacao-info.erro { color: #b3261e; font-weight: bold; }
+
+/* mapa */
+#mapa {
+    height: 380px;
+    max-width: 1000px;
+    margin: 16px auto 0;
+    border: 5px solid var(--grafite);
+    z-index: 1;
+}
+.mapa-endereco { text-align: center; font-size: large; padding: 12px; }
+
+
+#btn-topo {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    width: 46px;
+    height: 46px;
+    border: 3px solid var(--grafite);
+    background-color: var(--verde_floresta);
+    color: var(--creme);
+    font-size: 1.4em;
+    cursor: pointer;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s;
+    z-index: 1001;
+}
+#btn-topo.visivel { opacity: 1; pointer-events: auto; }
+
+footer p { padding: 10px; text-align: center; }
+
+@media (max-width: 480px) {
+    .linha-2, .linha-endereco, .conversor-linha { grid-template-columns: 1fr; }
+    .conversor_sec h1, .voluntario h1, .localizacao h1 { font-size: 1.4rem; padding: 10px 4px; }
+    #mapa { height: 300px; }
+}
